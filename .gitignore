@@ -1,0 +1,22 @@
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, generated builds, and runtime data
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+/backend/logs/
+/backend/docker/loki-data/
+/backend/docker/loki-wal/
